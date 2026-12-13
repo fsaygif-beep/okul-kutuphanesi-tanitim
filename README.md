@@ -9,3 +9,5 @@ Görseller programın özelliklerini örnek verilerle anlatır.
 ![Kitap kataloğu, ödünç ve iade](gorseller/katalog-odunc.webp)
 
 ![Kitap sayımı, raf kontrolü ve raporlar](gorseller/sayim-raporlar.webp)
+
+![Barkod, sırt etiketi, kişisel sayfalar, tavsiyeler, dil desteği, mesajlar, görseller ve alıntılar](gorseller/diger-ozellikler.webp)
