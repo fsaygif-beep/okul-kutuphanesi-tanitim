@@ -11,3 +11,7 @@ Görseller programın özelliklerini örnek verilerle anlatır.
 ![Kitap sayımı, raf kontrolü ve raporlar](gorseller/sayim-raporlar.webp)
 
 ![Barkod, sırt etiketi, kişisel sayfalar, tavsiyeler, dil desteği, mesajlar, görseller ve alıntılar](gorseller/diger-ozellikler.webp)
+
+### Yönetici paneli
+
+![Yönetici panelinin sol menüsü ve örnek özellik ekranları](gorseller/yonetici-menusu.webp)
